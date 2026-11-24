@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SentinelaLog | Portfólio de Letícia Mendonça</title>
+    <meta name="description" content="Projeto 2: SentinelaLog, sistema didático em Python de controle de acesso a um laboratório, com matrículas mascaradas, verificador de senhas e auditoria.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topo">
+      <a class="marca" href="index.html">Letícia Mendonça</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projeto.html">Projeto Alô Recife</a></li>
+          <li><a href="sentinelalog.html" aria-current="page">Projeto SentinelaLog</a></li>
+          <li><a href="estudos.html">Estudos e lazer</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>SentinelaLog</h1>
+        <p class="lead">Um sistema em Python para controlar quem entra em um laboratório, com registro de acessos e auditoria. É meu projeto didático de cibersegurança.</p>
+      </section>
+      <section>
+        <h2>O que ele faz</h2>
+        <div class="cartoes">
+          <article>
+            <h3>Login e usuários</h3>
+            <p>Cadastro, consulta, edição e remoção de usuários (CRUD), com acesso por login.</p>
+          </article>
+          <article>
+            <h3>Registro de acessos</h3>
+            <p>Cada entrada no laboratório fica registrada, para saber quem acessou e quando.</p>
+          </article>
+          <article>
+            <h3>Auditoria</h3>
+            <p>As ações feitas no sistema ficam em um histórico que pode ser conferido depois.</p>
+          </article>
+        </div>
+      </section>
+      <section>
+        <h2>Cuidados com a segurança</h2>
+        <ul>
+          <li><strong>Matrícula mascarada:</strong> nas telas, a matrícula aparece com só os dois primeiros caracteres visíveis (por exemplo, <code>20******</code>), para não expor o número inteiro.</li>
+          <li><strong>Verificador de força de senhas:</strong> no cadastro e na troca de senha, o sistema confere se a senha está em uma lista de senhas comuns e se cumpre critérios de força.</li>
+          <li><strong>Agente de matrículas:</strong> um módulo cuida da geração das matrículas. Hoje ele segue regras.</li>
+        </ul>
+      </section>
+      <section>
+        <h2>Ficha do projeto</h2>
+        <dl class="ficha">
+          <dt>Linguagem</dt>
+          <dd>Python</dd>
+          <dt>Tipo</dt>
+          <dd>Projeto didático</dd>
+          <dt>Cenário</dt>
+          <dd>Controle de acesso a um laboratório</dd>
+          <dt>Áreas</dt>
+          <dd>Cibersegurança e inteligência artificial</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Próximo passo</h2>
+        <p>Quero que o agente de matrículas use inteligência artificial para gerar as matrículas, no lugar das regras fixas. Assim o projeto junta os dois assuntos que eu quero estudar: cibersegurança e IA.</p>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; <span id="ano">2026</span> Letícia Mendonça Lagos</p>
+    </footer>
+  </body>
+</html>

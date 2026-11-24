@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Alô Recife | Portfólio de Letícia Mendonça</title>
+    <meta name="description" content="Projeto 1: Alô Recife, um totemfone que reaproveita os orelhões do Recife para montar roteiros personalizados.">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topo">
+      <a class="marca" href="index.html">Letícia Mendonça</a>
+      <nav aria-label="Principal">
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="projeto.html" aria-current="page">Projeto Alô Recife</a></li>
+          <li><a href="sentinelalog.html">Projeto SentinelaLog</a></li>
+          <li><a href="estudos.html">Estudos e lazer</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="hero">
+        <h1>Alô Recife</h1>
+        <p class="lead">Um totemfone que dá nova vida aos orelhões do Recife: a pessoa responde a um quiz e recebe um roteiro feito para ela.</p>
+      </section>
+      <section>
+        <h2>Como funciona</h2>
+        <ol>
+          <li>O turista ou morador se aproxima do totem, instalado em um orelhão reaproveitado.</li>
+          <li>Responde a seis perguntas: horário, região do Recife, quantas pessoas vão, ambiente fechado ou aberto, o que quer viver e se precisa de acessibilidade.</li>
+          <li>O totem monta um roteiro personalizado com base nas respostas.</li>
+        </ol>
+      </section>
+      <section>
+        <h2>Por que existe</h2>
+        <p>O Recife tem grande potencial histórico-cultural, mas os visitantes costumam repetir os mesmos pontos turísticos e deixam de conhecer outros ícones da cidade. O Alô Recife aproxima a informação turística de quem está na rua, para que a cidade seja de fato conhecida.</p>
+        <dl class="ficha">
+          <dt>Abrangência</dt>
+          <dd>A cidade toda do Recife</dd>
+          <dt>Público</dt>
+          <dd>Turistas e moradores</dd>
+          <dt>Tecnologia</dt>
+          <dd>Totem com botões controlados por Arduino</dd>
+          <dt>Idiomas</dt>
+          <dd>Português, inglês, espanhol e francês</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Experimente o quiz</h2>
+        <p>Protótipo em JavaScript com as perguntas do totem. O passeio sugerido no final é um dado de exemplo.</p>
+        <div class="totem" id="totem" aria-live="polite">
+          <p>Descubra o Recife do seu jeito.</p>
+          <button type="button" data-acao="comecar">Pra onde ir hoje?</button>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; <span id="ano">2026</span> Letícia Mendonça Lagos</p>
+    </footer>
+  </body>
+</html>

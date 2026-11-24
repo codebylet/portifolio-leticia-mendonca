@@ -1,0 +1,289 @@
+:root {
+  --mar: #0e6b82;
+  --fundo: #edf6f6;
+  --escuro: #0b2f3a;
+  --sol: #f4b73c;
+  --linha: #c9dfe0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;
+  color: var(--escuro);
+  background: var(--fundo);
+}
+
+body::before {
+  content: "";
+  display: block;
+  height: 18px;
+  background: radial-gradient(circle at 11px 9px,var(--fundo) 4px,transparent 4.5px) 0 0/22px 18px,var(--sol);
+}
+
+h1,h2,h3,.marca {
+  font-family: "Palatino Linotype",Palatino,Georgia,serif;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem,6vw,3.25rem);
+  margin: 0 0 .5rem;
+}
+
+h2 {
+  font-size: 1.6rem;
+  margin: 2.5rem 0 .75rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin: 1rem 0 .5rem;
+}
+
+a {
+  color: var(--mar);
+}
+
+a:focus-visible,button:focus-visible,select:focus-visible {
+  outline: 3px solid var(--sol);
+  outline-offset: 2px;
+}
+
+.topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 2rem;
+  padding: 1rem clamp(1rem,5vw,4rem);
+  background: var(--escuro);
+}
+
+.marca {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #d7ecee;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+
+nav a:hover,nav a[aria-current="page"] {
+  color: #fff;
+  border-bottom-color: var(--sol);
+}
+
+main {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2.5rem clamp(1rem,5vw,4rem) 3rem;
+}
+
+.lead {
+  max-width: 38rem;
+  font-size: 1.2rem;
+}
+
+.botao,button {
+  display: inline-block;
+  padding: .65rem 1.25rem;
+  border: 0;
+  border-radius: .4rem;
+  background: var(--mar);
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover,button:hover {
+  background: var(--escuro);
+}
+
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(15rem,1fr));
+  gap: 1.25rem;
+}
+
+.cartoes article {
+  background: #fff;
+  border: 1px solid var(--linha);
+  border-left: 6px solid var(--mar);
+  border-radius: .4rem;
+  padding: 1.25rem;
+}
+
+.cartoes h3 {
+  margin-top: 0;
+}
+
+.ficha {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: .25rem 1.5rem;
+}
+
+.ficha dt {
+  font-weight: 700;
+}
+
+.ficha dd {
+  margin: 0;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: .25rem;
+  max-width: 20rem;
+  margin-bottom: 1rem;
+}
+
+select {
+  padding: .5rem;
+  border: 1px solid var(--mar);
+  border-radius: .4rem;
+  background: #fff;
+  color: var(--escuro);
+  font: inherit;
+}
+
+#resultado {
+  margin-top: 1.5rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chips li {
+  padding: .2rem .8rem;
+  border: 1px solid var(--mar);
+  border-radius: 2rem;
+  background: #fff;
+}
+
+.links li {
+  margin-bottom: .5rem;
+}
+
+footer {
+  padding: 1.5rem 1rem;
+  background: var(--escuro);
+  color: #d7ecee;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+}
+
+.hero.com-foto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2rem;
+}
+
+.texto {
+  flex: 1 1 20rem;
+}
+
+.foto {
+  flex: 0 1 16rem;
+  width: 100%;
+  max-width: 16rem;
+  height: auto;
+  border: 6px solid #fff;
+  border-radius: .4rem;
+}
+
+.totem {
+  --vermelho: #9b2226;
+  --verde: #3f7f63;
+  --mostarda: #dd9b3a;
+  --azul: #1f78a3;
+  max-width: 24rem;
+  padding: 1.25rem;
+  background: #fff6ea;
+  border: 1px solid var(--linha);
+  border-radius: .4rem;
+}
+
+.totem::before {
+  content: "";
+  display: block;
+  height: 14px;
+  margin: -1.25rem -1.25rem 1rem;
+  background: linear-gradient(135deg,var(--vermelho) 50%,transparent 50%) 0 0/28px 14px,linear-gradient(225deg,var(--azul) 50%,transparent 50%) 14px 0/28px 14px,var(--mostarda);
+}
+
+.totem h3 {
+  font-size: 1.4rem;
+  margin-top: .25rem;
+}
+
+.totem p {
+  margin: .5rem 0;
+}
+
+.totem progress {
+  width: 100%;
+  height: .5rem;
+  accent-color: var(--vermelho);
+}
+
+.totem .passo {
+  font-size: .85rem;
+  font-weight: 700;
+  color: var(--vermelho);
+}
+
+.totem button {
+  display: block;
+  width: 100%;
+  margin-top: .6rem;
+  text-align: left;
+  background: var(--vermelho);
+}
+
+.totem button:nth-of-type(4n+2) {
+  background: var(--verde);
+}
+
+.totem button:nth-of-type(4n+3) {
+  background: var(--mostarda);
+  color: #2b1a05;
+}
+
+.totem button:nth-of-type(4n) {
+  background: var(--azul);
+}
+
+.totem button:hover {
+  filter: brightness(.9);
+}
