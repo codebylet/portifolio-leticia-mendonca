@@ -7,11 +7,11 @@ Meu portfólio pessoal, feito com HTML, CSS e JavaScript para a atividade "Site 
 - **Início** (`index.html`): quem sou, meus interesses profissionais e o que estou aprendendo.
 - **Projeto Alô Recife** (`projeto.html`): descrição do Projeto 1, com um quiz interativo que reproduz as perguntas do totem.
 - **Projeto SentinelaLog** (`sentinelalog.html`): descrição do Projeto 2, um sistema em Python de controle de acesso a um laboratório.
-- **Estudos e lazer** (`estudos.html`): links de estudo, incluindo o Curso em Vídeo do Gustavo Guanabara, e o que me inspira.
+- **Estudos e lazer** (`estudos.html`): links de estudo, incluindo o Curso em Vídeo do Gustavo Guanabara, e o que eu faço no tempo livre.
 
 ## Projeto 1: Alô Recife
 
-Um totemfone que reaproveita os orelhões do Recife. O turista ou morador responde a seis perguntas (horário, região, quantas pessoas, ambiente, o que quer viver e acessibilidade) e recebe um passeio personalizado. O totem usa Arduino nos botões e funciona em português, inglês, espanhol e francês.
+Um totemfone que reaproveita os orelhões do Recife. O turista ou morador responde a seis perguntas (horário, região, quantas pessoas, ambiente, o que quer viver e acessibilidade) e recebe um passeio personalizado. O totem usa Arduino nos botões e funciona em português, inglês, espanhol e alemão.
 
 ## Projeto 2: SentinelaLog
 
